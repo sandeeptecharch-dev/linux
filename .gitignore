@@ -1,8 +1,0 @@
-# Lab sandbox created by labs/practice.sh
-labs/sandbox/
-
-# OS / editor files
-.DS_Store
-.vscode/
-*.swp
-*.log
